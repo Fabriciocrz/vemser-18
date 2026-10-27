@@ -1,0 +1,32 @@
+Nome completo: Fabricio Emanuel Cruz
+Data: 26/10/2026
+
+Sequência cronológica de comandos executados:
+
+# 1. Clone do tutorial fora do repositório (para não trazer a pasta .git)
+cd ~  (volta para a pasta do usuário, fora do repositório vemser-18)
+git clone https://github.com/docker/getting-started-todo-app (clona o projeto do tutorial do GitHub)
+
+- Criei 02-task-final e mandei os arquivos copiados pra lá.
+
+# 2. Execução da aplicação
+
+cd ~/vemser-18/02-docker/02-task-final (entra na pasta da task)
+docker compose up --build --detach (constrói as imagens do backend e do client e sobe os 5 serviços em segundo plano)
+docker compose ps (lista os containers da aplicação e o status de cada um)
+
+- Testei a aplicação em http://localhost conforme orientado pelo tutorial
+
+# 3. Publicação da imagem final
+
+docker build -t fabriciocrz/getting-started-todo-app . (constrói a imagem final)
+docker run --detach --name todo --publish 8080:3000 fabriciocrz/getting-started-todo-app (roda o container da imagem em segundo plano na porta 8080)
+ 
+- Testei a aplicação em http://localhost:8080
+
+docker push fabriciocrz/getting-started-todo-app (envia a imagem para o Docker Hub)
+ 
+# 4. Versionamento na develop
+git add . (prepara todos os arquivos da task para o commit)
+git commit -m "feat: task final docker - getting-started-todo-app com compose" (faz o commit)
+git push (envia o commit para a develop no GitHub)
