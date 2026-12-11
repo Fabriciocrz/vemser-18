@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Contato - Oriens</title>
+</head>
+
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="container">
+    <nav aria-label="Menu principal">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="" width="64" height="64" />
+        Oriens
+      </a>
+      <div class="menu">
+        <a href="index.html">Início</a>
+        <a href="planos.html">Planos</a>
+        <a href="contato.html" aria-current="page">Contato</a>
+      </div>
+    </nav>
+
+    <div class="barra-acessibilidade">
+      <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+      <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+      <button type="button" id="btn-alto-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="container">
+    <h1>Cotação e atendimento</h1>
+    <p>Preencha o formulário para receber uma proposta ou falar com a nossa equipe. Respondemos em até 2 dias úteis.</p>
+    <p>Em caso de emergência, não use o formulário: ligue para <a href="tel:08000000000">0800 000 0000</a> ou para o SAMU, <a href="tel:192">192</a>.</p>
+
+    <form aria-labelledby="titulo-form">
+      <h2 id="titulo-form">Solicitar cotação</h2>
+
+      <label for="nome">Nome completo</label>
+      <input type="text" id="nome" name="nome" autocomplete="name" minlength="3" placeholder="Insira seu nome completo " required />
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" autocomplete="email" placeholder="Insira seu e-mail" required />
+
+      <label for="telefone">Telefone com DDD</label>
+      <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="Insira seu telefone com DDD" required />
+
+      <label for="cpf">CPF</label>
+      <input type="text" id="cpf" name="cpf" placeholder="Insira seu CPF" required />
+      <p id="dica-cpf" class="dica">Somente os 11 números, sem pontos nem traço.</p>
+
+      <fieldset>
+        <legend>Modalidade do plano</legend>
+        <div class="opcao">
+          <input type="radio" id="modalidade-individual" name="modalidade" value="individual" required />
+          <label for="modalidade-individual">Individual</label>
+        </div>
+        <div class="opcao">
+          <input type="radio" id="modalidade-familiar" name="modalidade" value="familiar" />
+          <label for="modalidade-familiar">Familiar</label>
+        </div>
+        <div class="opcao">
+          <input type="radio" id="modalidade-empresarial" name="modalidade" value="empresarial" />
+          <label for="modalidade-empresarial">Empresarial</label>
+        </div>
+      </fieldset>
+
+      <label for="mensagem">Mensagem (opcional)</label>
+      <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte como podemos ajudar"></textarea>
+
+      <button type="submit">Enviar solicitação</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Oriens - Plano de Saúde</p>
+    <p>Emergência 24 horas: <a href="tel:08000000000">0800 000 0000</a></p>
+    <p>Ouvidoria: <a href="mailto:ouvidoria@oriens.com">ouvidoria@oriens.com</a></p>
+    <small>&copy; 2024 - <span id="ano-atual">2026</span> Oriens. Todos os direitos reservados.</small>
+    <script>
+    document.getElementById("ano-atual").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+
+</html>

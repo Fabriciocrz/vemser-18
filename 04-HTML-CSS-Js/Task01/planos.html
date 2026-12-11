@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Planos - Oriens</title>
+</head>
+
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="container">
+    <nav aria-label="Menu principal">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="" width="64" height="64" />
+        Oriens
+      </a>
+      <div class="menu">
+        <a href="index.html">Início</a>
+        <a href="planos.html" aria-current="page">Planos</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+
+    <div class="barra-acessibilidade">
+      <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+      <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+      <button type="button" id="btn-alto-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="container">
+    <h1>Planos e coberturas</h1>
+    <p>Conheça as modalidades da Oriens e os prazos de carência de cada tipo de atendimento.</p>
+
+    <section>
+      <h2>Modalidades</h2>
+      <h3>Individual</h3>
+      <p>Para uma pessoa, com consultas, exames, internações e telemedicina.</p>
+      <h3>Familiar</h3>
+      <p>Para o titular e seus dependentes, como cônjuge e filhos, com a mesma cobertura do plano individual.</p>
+      <h3>Empresarial</h3>
+      <p>Para empresas a partir de duas pessoas, com condições especiais para colaboradores e dependentes.</p>
+    </section>
+
+    <section>
+      <h2>Prazos de carência</h2>
+      <p>Carência é o tempo que você precisa esperar, depois de contratar o plano, para usar cada tipo de atendimento.</p>
+      <table>
+        <caption>Prazos de carência por tipo de atendimento</caption>
+        <thead>
+          <tr>
+            <th scope="col">Atendimento</th>
+            <th scope="col">Prazo de carência</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Urgência e emergência</th>
+            <td>24 horas</td>
+          </tr>
+          <tr>
+            <th scope="row">Consultas e exames simples</th>
+            <td>30 dias</td>
+          </tr>
+          <tr>
+            <th scope="row">Exames complexos e terapias</th>
+            <td>180 dias</td>
+          </tr>
+          <tr>
+            <th scope="row">Internações e cirurgias</th>
+            <td>180 dias</td>
+          </tr>
+          <tr>
+            <th scope="row">Parto</th>
+            <td>300 dias</td>
+          </tr>
+          <tr>
+            <th scope="row">Doenças e lesões preexistentes</th>
+            <td>24 meses</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Oriens - Plano de Saúde</p>
+    <p>Emergência 24 horas: <a href="tel:08000000000">0800 000 0000</a></p>
+    <p>Ouvidoria: <a href="mailto:ouvidoria@oriens.com">ouvidoria@oriens.com</a></p>
+    <small>&copy; 2024 - <span id="ano-atual">2026</span> Oriens. Todos os direitos reservados.</small>
+    <script>
+    document.getElementById("ano-atual").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+
+</html>
