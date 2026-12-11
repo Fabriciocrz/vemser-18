@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Oriens - Plano de Saúde</title>
+</head>
+
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="container">
+    <nav aria-label="Menu principal">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Logo da empresa Oriens" width="64" height="64" />
+        Oriens
+      </a>
+      <div class="menu">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="planos.html">Planos</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+
+    <div class="barra-acessibilidade">
+        <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="btn-alto-contraste" aria-pressed="false">Alto contraste</button>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="container">
+    <h1>Oriens: um novo dia para o seu cuidado</h1>
+    <p>Planos de saúde individuais, familiares e empresariais, com atendimento humano e acessível.</p>
+
+    <figure class="destaque-imagem">
+      <img id="imagem-banner" src="img/banner.jpeg" alt="Recepcionista atendendo uma senhora idosa" width="800" height="400" />
+      <figcaption>Atendimento acolhedor desde o primeiro horário do dia.</figcaption>
+    </figure>
+    <button type="button" id="btn-filtro-imagem" aria-pressed="false">Alternar filtro da imagem</button>
+
+    <section>
+      <h2>Nossos diferenciais</h2>
+      <h3>Atendimento 24 horas</h3>
+      <p>Central de atendimento e pronto-socorro disponíveis todos os dias, a qualquer hora.</p>
+      <h3>Telemedicina</h3>
+      <p>Consultas por vídeo com clínicos gerais, sem sair de casa.</p>
+      <h3>Rede credenciada</h3>
+      <p>Hospitais, clínicas e laboratórios parceiros em todo o país.</p>
+    </section>
+
+    <section>
+      <h2>Canais de atendimento</h2>
+      <p>Emergência 24 horas: <a href="tel:08000000000">0800 000 0000</a></p>
+      <p>Central de atendimento: <a href="tel:08000000001">0800 000 0001</a></p>
+      <p>Em caso de risco de vida, ligue para o SAMU: <a href="tel:192">192</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Oriens - Plano de Saúde</p>
+    <p>Emergência 24 horas: <a href="tel:08000000000">0800 000 0000</a></p>
+    <p>Ouvidoria: <a href="mailto:ouvidoria@oriens.com">ouvidoria@oriens.com</a></p>
+    <small>&copy; 2024 - <span id="ano-atual">2026</span> Oriens. Todos os direitos reservados.</small>
+    <script>
+    document.getElementById("ano-atual").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+
+</html>
